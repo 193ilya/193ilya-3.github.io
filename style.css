@@ -1,0 +1,514 @@
+/* Mobile First стили */
+/* Базовые стили для мобильных устройств (до 768px) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 14px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Контейнер - 100% ширины на мобильных */
+.container {
+    width: 100%;
+    padding: 0 1rem;
+}
+
+/* Шапка - Mobile */
+#header {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    padding: 1rem 0;
+    width: 100%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.site-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Навигация - Mobile (вертикальный список) */
+#nav {
+    width: 100%;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.menu li {
+    width: 100%;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: rgba(255,255,255,0.1);
+    text-align: center;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    background-color: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+/* Основной контент - Mobile */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1.5rem 1rem;
+    margin: 1rem 0;
+}
+
+.content-section {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+/* Изменение порядка на мобильных: таблица ПЕРВАЯ, ссылки ВТОРЫЕ */
+.table-section {
+    order: 1; /* Таблица будет первой */
+}
+
+.links-section {
+    order: 2; /* Ссылки будут вторыми */
+}
+
+.form-section {
+    order: 3; /* Форма будет третьей */
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+h2 {
+    color: #34495e;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #ecf0f1;
+    font-size: 1.5rem;
+}
+
+/* Таблицы - Mobile */
+.links-table,
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    overflow-x: auto;
+    display: block;
+}
+
+.links-table th,
+.styled-table th {
+    background-color: #34495e;
+    color: white;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+}
+
+.links-table td,
+.styled-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: top;
+}
+
+.links-table tbody tr:nth-child(even),
+.styled-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.links-table tbody tr:nth-child(odd),
+.styled-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.links-table tbody tr:hover,
+.styled-table tbody tr:hover {
+    background-color: #e3f2fd;
+}
+
+/* Ссылки в таблице */
+.links-table a {
+    color: #1976d2;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    word-break: break-word;
+}
+
+.links-table a:hover {
+    color: #d32f2f;
+    text-decoration: underline;
+}
+
+.links-table img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+.numbered-links {
+    list-style-type: decimal;
+    margin-left: 1.25rem;
+}
+
+.numbered-links li {
+    margin-bottom: 0.5rem;
+}
+
+.fragment-section {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px dashed #bdc3c7;
+}
+
+/* Форма - Mobile */
+.contact-form {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: normal;
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.checkbox-group label {
+    display: inline;
+    margin-bottom: 0;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+button {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+}
+
+/* Подвал - Mobile */
+#footer {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    width: 100%;
+    margin-top: auto;
+}
+
+#footer p {
+    opacity: 0.9;
+}
+
+/* ============================================ */
+/* Media Query для планшетов (768px и выше) */
+/* ============================================ */
+
+@media (min-width: 768px) {
+    html {
+        font-size: 15px;
+    }
+    
+    .container {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+    }
+    
+    /* Шапка - Tablet */
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .site-name {
+        font-size: 1.6rem;
+        text-align: left;
+    }
+    
+    /* Навигация - Tablet (горизонтальное меню) */
+    #nav {
+        width: auto;
+    }
+    
+    .menu {
+        flex-direction: row;
+        gap: 1.5rem;
+        width: auto;
+    }
+    
+    .menu li {
+        width: auto;
+    }
+    
+    .menu a {
+        padding: 0.5rem 1rem;
+        background-color: transparent;
+    }
+    
+    /* Основной контент - Tablet */
+    main {
+        padding: 2rem 1.5rem;
+        margin: 1.5rem auto;
+        border-radius: 12px;
+    }
+    
+    /* Возвращаем нормальный порядок на планшетах и десктопах */
+    .table-section {
+        order: 2;
+    }
+    
+    .links-section {
+        order: 1;
+    }
+    
+    .form-section {
+        order: 3;
+    }
+    
+    .content-section {
+        padding: 2rem;
+    }
+    
+    /* Таблицы - Tablet */
+    .links-table,
+    .styled-table {
+        font-size: 0.95rem;
+        display: table;
+    }
+    
+    /* Форма - Tablet */
+    .contact-form {
+        padding: 2rem;
+    }
+    
+    .radio-group {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+    
+    button {
+        width: auto;
+        padding: 1rem 3rem;
+    }
+}
+
+/* ============================================ */
+/* Media Query для десктопов (992px и выше) */
+/* ============================================ */
+
+@media (min-width: 992px) {
+    html {
+        font-size: 16px;
+    }
+    
+    .container {
+        max-width: 960px;
+    }
+    
+    /* Шапка - Desktop */
+    .header-content {
+        padding: 0 1rem;
+    }
+    
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .site-name {
+        font-size: 1.8rem;
+    }
+    
+    /* Навигация - Desktop */
+    .menu {
+        gap: 2rem;
+    }
+    
+    .menu a {
+        padding: 0.75rem 1.5rem;
+        font-size: 1.1rem;
+    }
+    
+    /* Основной контент - Desktop */
+    main {
+        padding: 3rem 2rem;
+        margin: 2rem auto;
+    }
+    
+    .content-section {
+        padding: 2.5rem;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+        margin-bottom: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* Таблицы - Desktop */
+    .links-table,
+    .styled-table {
+        font-size: 1rem;
+    }
+    
+    .links-table th,
+    .styled-table th,
+    .links-table td,
+    .styled-table td {
+        padding: 1.25rem;
+    }
+    
+    /* Форма - Desktop */
+    .contact-form {
+        padding: 2.5rem;
+    }
+    
+    .form-group {
+        margin-bottom: 2rem;
+    }
+}
+
+/* ============================================ */
+/* Media Query для больших экранов (1200px и выше) */
+/* ============================================ */
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+    
+    main {
+        padding: 4rem 3rem;
+    }
+    
+    .content-section {
+        padding: 3rem;
+    }
+}
